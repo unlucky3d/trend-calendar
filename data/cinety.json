@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "works": [
   {
    "title": "나의 히어로 아카데미아 5-6기",
@@ -159,6 +159,46 @@
    "kind": "영화",
    "url": "https://cinety.sooplive.com/board/notice/213479705",
    "live": true
+  },
+  {
+   "title": "천원돌파 그렌라간",
+   "start": "2027-05-22",
+   "startTime": "저녁 8시",
+   "end": "",
+   "endTime": "",
+   "kind": "애니메이션",
+   "url": "https://cinety.sooplive.com/board/notice/196453453",
+   "live": false
+  },
+  {
+   "title": "우아한 세계",
+   "start": "2027-05-23",
+   "startTime": "저녁 6시",
+   "end": "",
+   "endTime": "",
+   "kind": "영화",
+   "url": "https://cinety.sooplive.com/board/notice/196539025",
+   "live": false
+  },
+  {
+   "title": "국가부도의 날",
+   "start": "2027-05-27",
+   "startTime": "저녁 6시",
+   "end": "",
+   "endTime": "",
+   "kind": "영화",
+   "url": "https://cinety.sooplive.com/board/notice/196919097",
+   "live": false
+  },
+  {
+   "title": "기생수",
+   "start": "2027-05-29",
+   "startTime": "저녁 6시",
+   "end": "",
+   "endTime": "",
+   "kind": "애니메이션",
+   "url": "https://cinety.sooplive.com/board/notice/197110471",
+   "live": false
   }
  ],
  "events": [

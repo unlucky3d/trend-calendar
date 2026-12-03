@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "works": [
   {
    "title": "나의 히어로 아카데미아 5-6기",
@@ -171,6 +171,16 @@
    "live": true
   },
   {
+   "title": "소드 아트 온라인 1기",
+   "start": "2026-12-03",
+   "startTime": "",
+   "end": "",
+   "endTime": "",
+   "kind": "",
+   "url": "https://cinety.sooplive.com/content/detail/2612033",
+   "live": true
+  },
+  {
    "title": "천원돌파 그렌라간",
    "start": "2027-05-22",
    "startTime": "저녁 8시",
@@ -258,7 +268,7 @@
    "영화·드라마·애니메이션 전 회차 무료 시청!",
    "이런 콘텐츠는 어때요?"
   ],
-  "free": 13,
+  "free": 14,
   "schedule": [
    "[공지] 같이보기 콘텐츠 일정 정리 (11월)",
    "78631794472763322.png"

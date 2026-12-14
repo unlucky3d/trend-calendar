@@ -85,7 +85,7 @@
    "endTime": "오후 3시",
    "kind": "드라마",
    "url": "https://cinety.sooplive.com/board/notice/212507211",
-   "live": true
+   "live": false
   },
   {
    "title": "공동경비구역 JSA",
@@ -121,8 +121,8 @@
    "title": "히트맨",
    "start": "2026-12-01",
    "startTime": "저녁 6시",
-   "end": "",
-   "endTime": "",
+   "end": "2026-12-15",
+   "endTime": "오후 3시",
    "kind": "영화",
    "url": "https://cinety.sooplive.com/board/notice/214096693",
    "live": true
@@ -136,16 +136,6 @@
    "kind": "",
    "url": "https://cinety.sooplive.com/content/detail/2612033",
    "live": true
-  },
-  {
-   "title": "우아한 세계",
-   "start": "2027-05-23",
-   "startTime": "저녁 6시",
-   "end": "",
-   "endTime": "",
-   "kind": "영화",
-   "url": "https://cinety.sooplive.com/board/notice/196539025",
-   "live": false
   },
   {
    "title": "국가부도의 날",
@@ -206,7 +196,7 @@
    "영화·드라마·애니메이션 전 회차 무료 시청!",
    "이런 콘텐츠는 어때요?"
   ],
-  "free": 12,
+  "free": 11,
   "schedule": [
    "[공지] 같이보기 콘텐츠 일정 정리 (11월)",
    "78631794472763322.png"

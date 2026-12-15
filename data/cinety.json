@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "works": [
   {
    "title": "응답하라 1994",
@@ -125,7 +125,7 @@
    "endTime": "오후 3시",
    "kind": "영화",
    "url": "https://cinety.sooplive.com/board/notice/214096693",
-   "live": true
+   "live": false
   },
   {
    "title": "소드 아트 온라인 1기",
@@ -136,16 +136,6 @@
    "kind": "",
    "url": "https://cinety.sooplive.com/content/detail/2612033",
    "live": true
-  },
-  {
-   "title": "국가부도의 날",
-   "start": "2027-05-27",
-   "startTime": "저녁 6시",
-   "end": "",
-   "endTime": "",
-   "kind": "영화",
-   "url": "https://cinety.sooplive.com/board/notice/196919097",
-   "live": false
   },
   {
    "title": "기생수",
@@ -196,7 +186,7 @@
    "영화·드라마·애니메이션 전 회차 무료 시청!",
    "이런 콘텐츠는 어때요?"
   ],
-  "free": 11,
+  "free": 10,
   "schedule": [
    "[공지] 같이보기 콘텐츠 일정 정리 (11월)",
    "78631794472763322.png"

@@ -73,16 +73,6 @@
    "live": false
   },
   {
-   "title": "소드 아트 온라인 1기",
-   "start": "2026-12-03",
-   "startTime": "",
-   "end": "",
-   "endTime": "",
-   "kind": "",
-   "url": "https://cinety.sooplive.com/content/detail/2612033",
-   "live": true
-  },
-  {
    "title": "범죄와의 전쟁: 나쁜놈들 전성시대",
    "start": "2026-12-27",
    "startTime": "오후 2시",
@@ -100,6 +90,16 @@
    "endTime": "",
    "kind": "영화",
    "url": "https://cinety.sooplive.com/board/notice/216573823",
+   "live": true
+  },
+  {
+   "title": "소드 아트 온라인",
+   "start": "",
+   "startTime": "",
+   "end": "2027-01-02",
+   "endTime": "오후 3시",
+   "kind": "",
+   "url": "https://cinety.sooplive.com/board/notice/216639571",
    "live": true
   }
  ],

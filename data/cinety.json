@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "works": [
   {
    "title": "원펀맨 1기",
@@ -93,6 +93,16 @@
    "live": true
   },
   {
+   "title": "단다단 1기",
+   "start": "2026-12-30",
+   "startTime": "저녁 6시",
+   "end": "",
+   "endTime": "",
+   "kind": "애니메이션",
+   "url": "https://cinety.sooplive.com/board/notice/216743597",
+   "live": true
+  },
+  {
    "title": "소드 아트 온라인",
    "start": "",
    "startTime": "",
@@ -141,7 +151,7 @@
    "영화·드라마·애니메이션 전 회차 무료 시청!",
    "이런 콘텐츠는 어때요?"
   ],
-  "free": 12,
+  "free": 13,
   "schedule": [
    "[공지] 같이보기 콘텐츠 일정 정리 (11월)",
    "78631794472763322.png"

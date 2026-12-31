@@ -1,0 +1,1556 @@
+{
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "soopCategories": [
+   {
+    "name": "토크/캠방",
+    "viewers": 34770
+   },
+   {
+    "name": "리그 오브 레전드",
+    "viewers": 27538
+   },
+   {
+    "name": "PUBG: 배틀그라운드",
+    "viewers": 24882
+   },
+   {
+    "name": "FC 온라인",
+    "viewers": 23132
+   },
+   {
+    "name": "버추얼",
+    "viewers": 20464
+   },
+   {
+    "name": "마인크래프트",
+    "viewers": 19401
+   },
+   {
+    "name": "메이플스토리",
+    "viewers": 14568
+   },
+   {
+    "name": "스타크래프트",
+    "viewers": 12611
+   },
+   {
+    "name": "여행",
+    "viewers": 4686
+   },
+   {
+    "name": "서든어택",
+    "viewers": 4435
+   },
+   {
+    "name": "취미",
+    "viewers": 2627
+   },
+   {
+    "name": "전략적 팀 전투",
+    "viewers": 2440
+   },
+   {
+    "name": "종합게임",
+    "viewers": 2111
+   },
+   {
+    "name": "피트니스",
+    "viewers": 1825
+   },
+   {
+    "name": "뮤직/댄스",
+    "viewers": 1573
+   }
+  ],
+  "soopLive": [
+   {
+    "nick": "봉준",
+    "title": "봉준 600만원 페이백 지금개봉합니다 맛만봅니다 FC온라인",
+    "category": "FC 온라인",
+    "viewers": 20365,
+    "url": "https://play.sooplive.co.kr/khm11903/299697759"
+   },
+   {
+    "nick": "우왁굳",
+    "title": "9부 : 와우 연말 콘서트",
+    "category": "토크/캠방",
+    "viewers": 12317,
+    "url": "https://play.sooplive.co.kr/ecvhao/299689883"
+   },
+   {
+    "nick": "철구형2↑",
+    "title": "철구 상어녀 참교육갑니다 50만개빵..지면 1월노휴방 오늘 가정폭력제대로갑니다",
+    "category": "PUBG: 배틀그라운드",
+    "viewers": 8603,
+    "url": "https://play.sooplive.co.kr/y1026/299692713"
+   },
+   {
+    "nick": "이상호",
+    "title": "이상호x애교용 goodbye2026 Welcome2027",
+    "category": "리그 오브 레전드",
+    "viewers": 7767,
+    "url": "https://play.sooplive.co.kr/lshooooo/299703135"
+   },
+   {
+    "nick": "팡이요",
+    "title": "팡이요 챌섭 해방+에공삼도전.새해복많이받으세요  메이플",
+    "category": "메이플스토리",
+    "viewers": 6994,
+    "url": "https://play.sooplive.co.kr/sccha21/299705589"
+   },
+   {
+    "nick": "타요~",
+    "title": "타요 2026년의 마무리는 로이세끼에서 술먹방 합니다!",
+    "category": "마인크래프트",
+    "viewers": 6519,
+    "url": "https://play.sooplive.co.kr/b13246/299697989"
+   },
+   {
+    "nick": "항상#킴성태",
+    "title": "킴성태 로이세끼에서 마지막한해 보내기 새해복많이받으세요",
+    "category": "마인크래프트",
+    "viewers": 5631,
+    "url": "https://play.sooplive.co.kr/rrvv17/299694395"
+   },
+   {
+    "nick": "깐숙",
+    "title": "웰컴 2027 ^__^",
+    "category": "리그 오브 레전드",
+    "viewers": 3617,
+    "url": "https://play.sooplive.co.kr/nangnan/299695991"
+   },
+   {
+    "nick": "남순",
+    "title": "남순 33만개빵 배진남 4시간제한 질시 벌칙 24시간하기 수니그룹",
+    "category": "PUBG: 배틀그라운드",
+    "viewers": 3580,
+    "url": "https://play.sooplive.co.kr/wnnw/299700169"
+   },
+   {
+    "nick": "아뚱.",
+    "title": "아뚱 연또몰래",
+    "category": "리그 오브 레전드",
+    "viewers": 3476,
+    "url": "https://play.sooplive.co.kr/gjstn7637/299686267"
+   },
+   {
+    "nick": "Calm_김윤환",
+    "title": "새해복많이받으십쇼 캄몬스타즈",
+    "category": "스타크래프트",
+    "viewers": 2843,
+    "url": "https://play.sooplive.co.kr/brainzerg7/299695867"
+   },
+   {
+    "nick": "문월:-)",
+    "title": "새복많",
+    "category": "토크/캠방",
+    "viewers": 2520,
+    "url": "https://play.sooplive.co.kr/moonwol0614/299703245"
+   }
+  ],
+  "updatedAt": "2026-12-31T17:30:28Z",
+  "summary": "SOOP 인기 카테고리: 토크/캠방, 리그 오브 레전드, PUBG: 배틀그라운드",
+  "soopKeywords": [
+   {
+    "word": "fc온라인",
+    "count": 4,
+    "viewers": 21946,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "로이세끼에서",
+    "count": 6,
+    "viewers": 14208,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "새해복많이받으세요",
+    "count": 8,
+    "viewers": 13446,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "연말",
+    "count": 4,
+    "viewers": 13101,
+    "change": 8342,
+    "isNew": false
+   },
+   {
+    "word": "콘서트",
+    "count": 5,
+    "viewers": 12754,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "와우",
+    "count": 4,
+    "viewers": 12734,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "새해",
+    "count": 44,
+    "viewers": 9983,
+    "change": 7927,
+    "isNew": false
+   },
+   {
+    "word": "상어녀",
+    "count": 2,
+    "viewers": 9922,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "50만개빵",
+    "count": 2,
+    "viewers": 9460,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "지면",
+    "count": 2,
+    "viewers": 9460,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "2027년",
+    "count": 26,
+    "viewers": 8409,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "해방",
+    "count": 3,
+    "viewers": 8371,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "술먹방",
+    "count": 8,
+    "viewers": 7733,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "메이플",
+    "count": 2,
+    "viewers": 7400,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "챌섭",
+    "count": 2,
+    "viewers": 7070,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "보내기",
+    "count": 2,
+    "viewers": 6606,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "많이",
+    "count": 28,
+    "viewers": 6406,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "받으세요",
+    "count": 21,
+    "viewers": 5813,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "씨나인",
+    "count": 16,
+    "viewers": 5565,
+    "change": 3737,
+    "isNew": false
+   },
+   {
+    "word": "수니그룹",
+    "count": 13,
+    "viewers": 5557,
+    "change": 3539,
+    "isNew": false
+   },
+   {
+    "word": "증명한다",
+    "count": 2,
+    "viewers": 4078,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "벌칙",
+    "count": 2,
+    "viewers": 3957,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "로이세끼2",
+    "count": 4,
+    "viewers": 3829,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "33만개빵",
+    "count": 2,
+    "viewers": 3821,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "2026년",
+    "count": 11,
+    "viewers": 3644,
+    "change": -11497,
+    "isNew": false
+   },
+   {
+    "word": "공장",
+    "count": 7,
+    "viewers": 3529,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "캄몬스타즈",
+    "count": 2,
+    "viewers": 3043,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "송년회",
+    "count": 5,
+    "viewers": 3040,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "갑니다",
+    "count": 4,
+    "viewers": 3001,
+    "change": null,
+    "isNew": true
+   },
+   {
+    "word": "하데스",
+    "count": 3,
+    "viewers": 2863,
+    "change": 437,
+    "isNew": false
+   }
+  ],
+  "soopSample": 300,
+  "chzzk": [
+   {
+    "name": "로스트아크",
+    "viewers": 46594,
+    "count": 10
+   },
+   {
+    "name": "마인크래프트",
+    "viewers": 14436,
+    "count": 19
+   },
+   {
+    "name": "이스케이프 프롬 타르코프",
+    "viewers": 14032,
+    "count": 4
+   },
+   {
+    "name": "래프트",
+    "viewers": 11871,
+    "count": 4
+   },
+   {
+    "name": "메이플스토리",
+    "viewers": 10034,
+    "count": 8
+   },
+   {
+    "name": "종합 게임",
+    "viewers": 6503,
+    "count": 5
+   },
+   {
+    "name": "월드 오브 워크래프트: 포에버",
+    "viewers": 3450,
+    "count": 5
+   },
+   {
+    "name": "더브 나이트 라이브",
+    "viewers": 2645,
+    "count": 4
+   },
+   {
+    "name": "전략적 팀 전투",
+    "viewers": 2513,
+    "count": 3
+   },
+   {
+    "name": "데드 바이 데이라이트",
+    "viewers": 2254,
+    "count": 5
+   },
+   {
+    "name": "이터널 리턴",
+    "viewers": 1781,
+    "count": 8
+   },
+   {
+    "name": "발로란트",
+    "viewers": 1541,
+    "count": 2
+   },
+   {
+    "name": "승리의 여신: 니케",
+    "viewers": 1485,
+    "count": 5
+   },
+   {
+    "name": "오버워치",
+    "viewers": 1392,
+    "count": 5
+   },
+   {
+    "name": "리그 오브 레전드",
+    "viewers": 1314,
+    "count": 5
+   }
+  ],
+  "twitch": [
+   {
+    "name": "Escape from Tarkov"
+   },
+   {
+    "name": "Grand Theft Auto V"
+   },
+   {
+    "name": "Dota 2"
+   },
+   {
+    "name": "League of Legends"
+   },
+   {
+    "name": "Path of Exile 2"
+   },
+   {
+    "name": "Counter-Strike"
+   },
+   {
+    "name": "World of Warcraft"
+   },
+   {
+    "name": "Grand Theft Auto VI"
+   },
+   {
+    "name": "Fortnite"
+   },
+   {
+    "name": "VALORANT"
+   },
+   {
+    "name": "ROB RUN"
+   },
+   {
+    "name": "Minecraft"
+   },
+   {
+    "name": "Tibia"
+   },
+   {
+    "name": "Dead by Daylight"
+   },
+   {
+    "name": "Marvel Rivals"
+   }
+  ],
+  "steamSellers": [
+   {
+    "name": "Call of Duty®: Modern Warfare® 4",
+    "url": "https://store.steampowered.com/app/4435490"
+   },
+   {
+    "name": "Dub Night Live",
+    "url": "https://store.steampowered.com/app/5099290"
+   },
+   {
+    "name": "Football Manager 27",
+    "url": "https://store.steampowered.com/app/4530370"
+   },
+   {
+    "name": "ELDEN RING",
+    "url": "https://store.steampowered.com/app/1245620"
+   },
+   {
+    "name": "택티컬 커맨더스 R",
+    "url": "https://store.steampowered.com/app/4595270"
+   },
+   {
+    "name": "Baldur's Gate 3",
+    "url": "https://store.steampowered.com/app/1086940"
+   },
+   {
+    "name": "Slay the Spire 2",
+    "url": "https://store.steampowered.com/app/2868840"
+   },
+   {
+    "name": "Core Keeper",
+    "url": "https://store.steampowered.com/app/1621690"
+   },
+   {
+    "name": "Project Zomboid",
+    "url": "https://store.steampowered.com/app/108600"
+   },
+   {
+    "name": "DELUXE EDITION - DJMAX RESPECT V",
+    "url": "https://store.steampowered.com/app/24542"
+   }
+  ],
+  "steamTop": [
+   {
+    "name": "Counter-Strike 2",
+    "players": 1311202,
+    "rank": 1,
+    "url": "https://store.steampowered.com/app/730"
+   },
+   {
+    "name": "Dota 2",
+    "players": 770898,
+    "rank": 2,
+    "url": "https://store.steampowered.com/app/570"
+   },
+   {
+    "name": "PUBG: BATTLEGROUNDS",
+    "players": 882601,
+    "rank": 3,
+    "url": "https://store.steampowered.com/app/578080"
+   },
+   {
+    "name": "Wallpaper Engine",
+    "players": 110324,
+    "rank": 4,
+    "url": "https://store.steampowered.com/app/431960"
+   },
+   {
+    "name": "Path of Exile 2 (한국 스팀 미판매)",
+    "players": 459206,
+    "rank": 5,
+    "url": "https://store.steampowered.com/app/2694490"
+   },
+   {
+    "name": "ROB RUN",
+    "players": 375325,
+    "rank": 6,
+    "url": "https://store.steampowered.com/app/4262460"
+   },
+   {
+    "name": "ALL PASSENGERS BUCKLE UP Demo",
+    "players": 302684,
+    "rank": 7,
+    "url": "https://store.steampowered.com/app/5734740"
+   },
+   {
+    "name": "Deadlock",
+    "players": 192776,
+    "rank": 8,
+    "url": "https://store.steampowered.com/app/1422450"
+   },
+   {
+    "name": "Apex 레전드™",
+    "players": 195658,
+    "rank": 9,
+    "url": "https://store.steampowered.com/app/1172470"
+   },
+   {
+    "name": "Slay the Spire 2",
+    "players": 125283,
+    "rank": 10,
+    "url": "https://store.steampowered.com/app/2868840"
+   },
+   {
+    "name": "톰 클랜시의 레인보우식스 시즈",
+    "players": 101092,
+    "rank": 11,
+    "url": "https://store.steampowered.com/app/359550"
+   },
+   {
+    "name": "War Thunder",
+    "players": 103758,
+    "rank": 12,
+    "url": "https://store.steampowered.com/app/236390"
+   },
+   {
+    "name": "마블 라이벌즈",
+    "players": 89629,
+    "rank": 13,
+    "url": "https://store.steampowered.com/app/2767030"
+   },
+   {
+    "name": "콜 오브 듀티®",
+    "players": 78403,
+    "rank": 14,
+    "url": "https://store.steampowered.com/app/1938090"
+   },
+   {
+    "name": "Terraria",
+    "players": 48849,
+    "rank": 15,
+    "url": "https://store.steampowered.com/app/105600"
+   }
+  ],
+  "steamRising": [
+   {
+    "name": "ALL PASSENGERS BUCKLE UP Demo",
+    "players": 302684,
+    "rank": 7,
+    "url": "https://store.steampowered.com/app/5734740",
+    "gain": null,
+    "isNew": true
+   },
+   {
+    "name": "호그와트 레거시",
+    "players": 30652,
+    "rank": 69,
+    "url": "https://store.steampowered.com/app/990080",
+    "gain": 58,
+    "isNew": false
+   },
+   {
+    "name": "Dub Night Live",
+    "players": 31347,
+    "rank": 52,
+    "url": "https://store.steampowered.com/app/5099290",
+    "gain": 41,
+    "isNew": false
+   },
+   {
+    "name": "Schedule I",
+    "players": 23495,
+    "rank": 90,
+    "url": "https://store.steampowered.com/app/3164500",
+    "gain": 41,
+    "isNew": false
+   },
+   {
+    "name": "Escape from Tarkov",
+    "players": 56010,
+    "rank": 63,
+    "url": "https://store.steampowered.com/app/3932890",
+    "gain": 37,
+    "isNew": false
+   },
+   {
+    "name": "PEAK",
+    "players": 18258,
+    "rank": 61,
+    "url": "https://store.steampowered.com/app/3527290",
+    "gain": 15,
+    "isNew": false
+   },
+   {
+    "name": "tModLoader",
+    "players": 43316,
+    "rank": 39,
+    "url": "https://store.steampowered.com/app/1281930",
+    "gain": 11,
+    "isNew": false
+   },
+   {
+    "name": "Enshrouded",
+    "players": 32178,
+    "rank": 97,
+    "url": "https://store.steampowered.com/app/1203620",
+    "gain": 11,
+    "isNew": false
+   },
+   {
+    "name": "Sons Of The Forest",
+    "players": 28358,
+    "rank": 75,
+    "url": "https://store.steampowered.com/app/1326470",
+    "gain": 8,
+    "isNew": false
+   },
+   {
+    "name": "R.E.P.O.",
+    "players": 29931,
+    "rank": 35,
+    "url": "https://store.steampowered.com/app/3241660",
+    "gain": 7,
+    "isNew": false
+   }
+  ],
+  "soopNews": [
+   {
+    "id": "khm11903",
+    "nick": "봉준",
+    "title": "새해맞이 봉준 노래대회!!(타플랫폼 상금헌터 가능)",
+    "body": "참여 조건 ✅인간, 버츄얼 스트리머 누구나 신청 가능합니다.유튜브, 치지직등 타플랫폼분들 상금헌터도 가능!!!(숲에서 잠시 방송키셔서 노래만 부르고 끄시면 괜찮습니다!)신청링크 :...",
+    "date": "2026-12-31 20:54",
+    "cat": "노래",
+    "deadline": "",
+    "reads": 13987,
+    "tag": "대회",
+    "viewers": 20365,
+    "peak": 76637,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/khm11903/post/216855921"
+   },
+   {
+    "id": "phonics1",
+    "nick": "김민교.",
+    "title": "오늘 롤CK 하실분 교톰듀오 출격합니다",
+    "body": "오늘 8시 교톰CK하실분정글:톰미드:김민교 회식하다가 말이 통해서 저희 듀오 출격하기로했습니다 롤 CK 하실분 8시 신청부탁드립니다크게 안하고 소소하게 가도록하겠슴돠 스트리머만 댓...",
+    "date": "2026-12-28 04:28",
+    "cat": "롤",
+    "deadline": "",
+    "reads": 75101,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 61951,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/phonics1/post/216547113"
+   },
+   {
+    "id": "rrvv17",
+    "nick": "항상#킴성태",
+    "title": "(스크림 방식 수정) 배그멸망전 30일 수요일 저녁 9시 스크림 신청받습니다",
+    "body": " 날짜시간 2026년 12월 30일 수요일 저녁 9시 신청자격 배그 멸망전 참가팀 신청방법 대표 한 명이 신청해 주시면 됩니다(신청예시)이엔드팀 신청합니다 상금 1등팀 200만원2...",
+    "date": "2026-12-28 21:21",
+    "cat": "배그",
+    "deadline": "",
+    "reads": 18692,
+    "tag": "모집",
+    "viewers": 5631,
+    "peak": 41475,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/rrvv17/post/216592223"
+   },
+   {
+    "id": "rrvv17",
+    "nick": "항상#킴성태",
+    "title": "오늘 배그 멸망전 스크림 참가자분들 필독해 주세요!",
+    "body": "",
+    "date": "2026-12-30 20:25",
+    "cat": "배그",
+    "deadline": "",
+    "reads": 10323,
+    "tag": "모집",
+    "viewers": 5631,
+    "peak": 41475,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/rrvv17/post/216756619"
+   },
+   {
+    "id": "ecvhao",
+    "nick": "우왁굳",
+    "title": "[12.31] 연말 왁타버스 just volleyball 대회",
+    "body": "안녕하세요.우왁굳 입니다.배그로 하려다가 배그는 스케일이 너무 커서 다음 기회로 미루고 저스트 발리볼로 하려고 합니다.아무래도 연말특집 방송이 많아서 몇시에 시작하게 될 지 모릅니...",
+    "date": "2026-12-29 02:03",
+    "cat": "배그",
+    "deadline": "",
+    "reads": 37246,
+    "tag": "대회",
+    "viewers": 12317,
+    "peak": 25524,
+    "watched": true,
+    "url": "https://www.sooplive.com/station/ecvhao/post/216619757"
+   },
+   {
+    "id": "ecvhao",
+    "nick": "우왁굳",
+    "title": "연말 왁타버스 Just Volleyball 대회 참가자 발표",
+    "body": "참가자 발표[2021 왁타버스]비챤, 주르르, 뢴트게늄, 비즈니스킴[고멤 클래식]비밀소녀, 독고혜지, 프리터, 소피아[고멤 아카데미]쵸로키, 불독, 미미짱짱세용, 젠투[고멤 하드...",
+    "date": "2026-12-30 22:03",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 21211,
+    "tag": "모집",
+    "viewers": 12317,
+    "peak": 25524,
+    "watched": true,
+    "url": "https://www.sooplive.com/station/ecvhao/post/216766697"
+   },
+   {
+    "id": "ecvhao",
+    "nick": "우왁굳",
+    "title": "우왁굳 2026 막밤 컨텐츠 상금 안내",
+    "body": "연말 특집 하이로그1위 : 분당 10만원 (최대 40만원)2위 : 분당 10만원 (최대 20만원)3위 : 10만원연말 특집 눕프핵해커 1위 : 50만원해커 2위 : 30만원해커 3...",
+    "date": "2026-12-29 00:52",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 7662,
+    "tag": "공지",
+    "viewers": 12317,
+    "peak": 25524,
+    "watched": true,
+    "url": "https://www.sooplive.com/station/ecvhao/post/216613747"
+   },
+   {
+    "id": "afstar1",
+    "nick": "ASL공식",
+    "title": "Google Play ASTL 시즌1 참가신청 안내",
+    "body": "안녕하세요.ASTL 담당자입니다.구글 플레이와 SOOP이 함께하는 스타크래프트: 리마스터 팀리그,Google Play ASTL 시즌1이 시작됩니다! 함께할 선수들의 많은 참가 신청...",
+    "date": "2026-12-27 14:13",
+    "cat": "스타",
+    "deadline": "",
+    "reads": 11544,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 23098,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/afstar1/post/216473999"
+   },
+   {
+    "id": "gosegu2",
+    "nick": "고세구!",
+    "title": "2027 쇠구컵 감독 공개 및 선수 모집",
+    "body": "쇠구컵 2027 감독님한둬얼 나는상윤 이상호 톰https://segucup.com/ 쇠구컵 관련 사이트링크쇠구컵 2027 선수 모집 공지선수 모집 기간12월 29일 ~ 1월 1일 ...",
+    "date": "2026-12-30 00:03",
+    "cat": "기타",
+    "deadline": "2027-01-01",
+    "reads": 87255,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 17941,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/gosegu2/post/216693361"
+   },
+   {
+    "id": "gksdidqksxn",
+    "nick": "준밧드",
+    "title": "배그 멸망전",
+    "body": "경기 보기 전 6시까지 오도록 하겠습니다이번에 제가 일 내겠습니다 금방 준비하고 올게염2026년 마지막 하루 잘 보내시고미리 새해 복 많이 받으세요😘",
+    "date": "2026-12-31 17:25",
+    "cat": "배그",
+    "deadline": "",
+    "reads": 978,
+    "tag": "대회",
+    "viewers": 484,
+    "peak": 16559,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/gksdidqksxn/post/216835097"
+   },
+   {
+    "id": "spbabobj",
+    "nick": "머독",
+    "title": "오늘 OUTLIER 합방 명단",
+    "body": " 머독 새라새라 물초코 양지랖 반타 캬앙 부르 김몽글 마왕이노리! 루루시 뿌요 오늘님다들 신청해주셔서 감사합니다!10시 30분 쯤디코 SOOP 종합게임방 종겜동 방으로 와주세요",
+    "date": "2026-12-29 18:11",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 9898,
+    "tag": "발표",
+    "viewers": 0,
+    "peak": 9604,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/spbabobj/post/216658863"
+   },
+   {
+    "id": "cotton1217",
+    "nick": "주르르",
+    "title": "로좋소 쇼츠 대결 우승팀 발표",
+    "body": "최또 / 채두나 / 단즈 - 사원팀 축하드립니다~!!상금 100만원 획득!!!!!! ",
+    "date": "2026-12-28 20:38",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 3421,
+    "tag": "발표",
+    "viewers": 0,
+    "peak": 8829,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/cotton1217/post/216587717"
+   },
+   {
+    "id": "243000",
+    "nick": "천양",
+    "title": "1/1 오후10시 술먹방하실 크루원 모집합니다",
+    "body": "그냥 점호식으로 각자 아바타 정도만 띄워놓고 술 마실 크루원 구합니다 각자 주량에 맞게 준비해주시면 됩니다 필참 아닙니다 마실분만 댓글 달아주세요 아무도 없으면 혼자 마십니다 ",
+    "date": "2027-01-01 01:02",
+    "cat": "크루모집",
+    "deadline": "",
+    "reads": 2598,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 8195,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/243000/post/216893573"
+   },
+   {
+    "id": "tiger3006",
+    "nick": "虎마예준虎",
+    "title": "판타지유배 뉴드림컵 대회 마범대 vs 와플대",
+    "body": "내일 오후5시30분쯤 찾아뵙겠습니다! ",
+    "date": "2026-12-27 17:30",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 897,
+    "tag": "대회",
+    "viewers": 0,
+    "peak": 7009,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/tiger3006/post/216486785"
+   },
+   {
+    "id": "lhtlgm",
+    "nick": "홍타쿠!",
+    "title": "새해 임홍택시 하실분",
+    "body": "댓글로 달아주시고한사람당 20~30분 정도 걸릴수있습니다! 2시 좀 넘어서 가능할것같습니다!",
+    "date": "2027-01-01 00:08",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 2128,
+    "tag": "모집",
+    "viewers": 334,
+    "peak": 6583,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/lhtlgm/post/216882363"
+   },
+   {
+    "id": "mingyeolhee",
+    "nick": "민결희",
+    "title": "[아이언원정대] 전생에 챌린저였던 내가 1월7일부터 아이언? 아이언원정대 지원자 모집.",
+    "body": "안녕하세요! 1월 7일부터 라이엇 아이언 대 - 패치가 있습니다! 여러분들 모두 아이언으로 내려가시기 때문에, 이번에 많은 롤 대회, 롤 내전을위한 티어가 필요하시지 않으신가요?...",
+    "date": "2026-12-31 19:57",
+    "cat": "롤",
+    "deadline": "",
+    "reads": 2884,
+    "tag": "모집",
+    "viewers": 978,
+    "peak": 5989,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/mingyeolhee/post/216849463"
+   },
+   {
+    "id": "sulstyle00",
+    "nick": "설영욱._.",
+    "title": "오늘 본선진출 2부 총 4시간만에 25만개 너무 감사합니다 / 본선 첫경기 케이대 일정",
+    "body": "몇일새 또 25만개를 3시간,그리고 4시간만에 받게되었는데분위기도 좋고, 당당할수있고 감사드립니다저희는 케이대의 픽으로 본선 첫경기 1월4일에 경기를 뛰게되었습니다케이대 강팀인거알...",
+    "date": "2026-12-31 06:39",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 685,
+    "tag": "대회",
+    "viewers": 498,
+    "peak": 5724,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/sulstyle00/post/216805899"
+   },
+   {
+    "id": "aforiginal",
+    "nick": "시네티",
+    "title": "[공지] 지상파/케이블 주요 콘텐츠 일정표(12/28~1/3)",
+    "body": " ",
+    "date": "2026-12-28 11:42",
+    "cat": "기획",
+    "deadline": "2027-01-03",
+    "reads": 1218,
+    "tag": "공지",
+    "viewers": 0,
+    "peak": 5689,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/aforiginal/post/216557981"
+   },
+   {
+    "id": "nyouuu30810",
+    "nick": "이주하!",
+    "title": "12/31 불닭 푸파플 모집!",
+    "body": "원하는 시간 미션 걸어주세용...",
+    "date": "2026-12-31 01:01",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 418,
+    "tag": "모집",
+    "viewers": 95,
+    "peak": 5593,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/nyouuu30810/post/216786099"
+   },
+   {
+    "id": "wnstn0905",
+    "nick": "(주)박사장$",
+    "title": "2026 년 마지막 배그멸망전당일",
+    "body": "7시배그멸망전이라6시까지오도록하겟습니다!!!",
+    "date": "2026-12-31 17:42",
+    "cat": "배그",
+    "deadline": "",
+    "reads": 731,
+    "tag": "대회",
+    "viewers": 0,
+    "peak": 4784,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/wnstn0905/post/216836425"
+   },
+   {
+    "id": "dokkhye0000",
+    "nick": "독고혜지_",
+    "title": "고멤클래식 소속으로 와꿋님의 연말 비치 발리볼 대회(?) 신청!!",
+    "body": "https://www.sooplive.com/station/ecvhao/post/216619757#comment_noti127610491 https://www.sooplive.co...",
+    "date": "2026-12-29 02:15",
+    "cat": "노래",
+    "deadline": "",
+    "reads": 785,
+    "tag": "대회",
+    "viewers": 0,
+    "peak": 4469,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/dokkhye0000/post/216620787"
+   },
+   {
+    "id": "70jeontaekyu",
+    "nick": "전태규",
+    "title": "대회날봐요",
+    "body": "아지트 준비완료",
+    "date": "2026-12-27 18:53",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 1035,
+    "tag": "대회",
+    "viewers": 0,
+    "peak": 3812,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/70jeontaekyu/post/216494505"
+   },
+   {
+    "id": "70jeontaekyu",
+    "nick": "전태규",
+    "title": "DM 레거시 펀딩 최종 명단 및 굿즈 신청 안내",
+    "body": " DM 레거시 펀딩 최종 명단 및 굿즈 신청 안내안녕하세요대회 떨어졌으니 밀린거 하나둘씩 다 하겠습니다 DM 스튜디오 오픈을 기념한 DM 레거시 펀딩이 마무리되었습니다.함께해 주신...",
+    "date": "2026-12-31 00:35",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 547,
+    "tag": "발표",
+    "viewers": 0,
+    "peak": 3812,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/70jeontaekyu/post/216783479"
+   },
+   {
+    "id": "tntntn13",
+    "nick": "안녕수야",
+    "title": "오늘 랄CK 하실분",
+    "body": "공장에 출근하게 되어서취소입니다 ㅠ.ㅠ다음에 같이해요...오늘 SLL 끝나고 랄CK하실분 잇나요저는 멤버보고 라인 남는데 갈개염사람없을시 메이플하러감 . . .ㅠㅠ맞밸알려주세염시청...",
+    "date": "2026-12-27 20:58",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 7200,
+    "tag": "모집",
+    "viewers": 840,
+    "peak": 3701,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/tntntn13/post/216507209"
+   },
+   {
+    "id": "tleod1818",
+    "nick": "빙밍_",
+    "title": "와우동과 심굴 가실 분 구합니다.",
+    "body": "딜러 두 분 모십니다!!!https://www.sooplive.com/station/jangjh5409/post/216593687 ",
+    "date": "2026-12-28 22:02",
+    "cat": "노래",
+    "deadline": "",
+    "reads": 909,
+    "tag": "모집",
+    "viewers": 154,
+    "peak": 3437,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/tleod1818/post/216596119"
+   },
+   {
+    "id": "gudcjf604",
+    "nick": "블랙워크",
+    "title": "29일 8시에 팀 대 팀 깐부킬내기 하실분",
+    "body": "대결미션제한으로 받을지 선입펀딩으로 맞라인 할지 모여서 정할게요 !!하실팀은 댓글 달아주세요 (몇 파전 할지 모름) ​용병가능합니다 (진짜비슷한사람만 ㅇㅈ)",
+    "date": "2026-12-29 06:51",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 3014,
+    "tag": "모집",
+    "viewers": 381,
+    "peak": 2880,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/gudcjf604/post/216632819"
+   },
+   {
+    "id": "kgoyangyeeee",
+    "nick": "누눙지",
+    "title": "[블루점프 24시간 다이아서버] 안내문!",
+    "body": "[눙지 개인벌칙]오늘 블루점프가 24시간 다이아서버를 하게 되는데요,다이아가 남으면 벌칙을 하게 됩니다! 0~999개 : 클리어 1000개~ 1999개: 하로하 정식 2000개~2...",
+    "date": "2026-12-29 15:57",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 1024,
+    "tag": "공지",
+    "viewers": 0,
+    "peak": 2756,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/kgoyangyeeee/post/216650525"
+   },
+   {
+    "id": "gmmw",
+    "nick": "새라새라♥",
+    "title": "30일 새덜식 가요제 참가자 명단",
+    "body": "15명 뽑으려고 했는데 16명 신청해서 고민하다가 16명으로 확정했습니다신청해주셔서 감사합니다💛SOOP콘텐츠 지원센터의 지원을 받은 콘텐츠라 SOOP단독 송출필수, 다시보기 삭제하...",
+    "date": "2026-12-28 02:50",
+    "cat": "노래",
+    "deadline": "",
+    "reads": 750,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 2684,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/gmmw/post/216542399"
+   },
+   {
+    "id": "candyrang00",
+    "nick": "하랑e♥",
+    "title": "남순오빠와 멤버들과 하는 첫 배그 펀딩 구해요ㅠㅠ",
+    "body": "제발 살려조,,,,,,,,대결이 열었습니다 도와주세요ㅠㅠ",
+    "date": "2026-12-31 23:09",
+    "cat": "배그",
+    "deadline": "",
+    "reads": 146,
+    "tag": "모집",
+    "viewers": 241,
+    "peak": 2552,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/candyrang00/post/216872725"
+   },
+   {
+    "id": "busky3",
+    "nick": "하두링",
+    "title": "간만에 대회 하고시퍼욘.. 따봉프리즈",
+    "body": "https://www.sooplive.com/station/gosegu2/post/216693361#comment_noti127712701 나하나쯤이야 하지말고 따봉좀 눌러쥬뗴욘....",
+    "date": "2026-12-30 21:10",
+    "cat": "노래",
+    "deadline": "",
+    "reads": 715,
+    "tag": "대회",
+    "viewers": 365,
+    "peak": 2357,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/busky3/post/216761277"
+   },
+   {
+    "id": "ah2ruu",
+    "nick": "히루",
+    "title": "포탈 열어주실 흑마분 구합니다!!!",
+    "body": "안녕하세여제가 곧 와연콘에 참가하는데요달라란에서 공연할 예정인데왁굳님 이동시켜주실 흑마법사님 구합니다!!!그리구 달라란에서 공연하는데 마니 보러와주세요..아무도 없을까바..ㅠㅠ 왁...",
+    "date": "2027-01-01 02:11",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 120,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 2228,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/ah2ruu/post/216903543"
+   },
+   {
+    "id": "kto9472",
+    "nick": "옥맨",
+    "title": "12월 31일 인생 최고의 5/3 듀스룰 CK 하실분 구합니다. (메인펀딩)",
+    "body": "2026 년 12월 31일 저녁타임한해를 마무리하는 그 시간을인생최고의 5/3 듀스룰로 마무리 하실분 찾습니다.제 방에서 메인펀딩 (83임쪼금만) 형님 께서 만개 있으시고추가로 혹...",
+    "date": "2026-12-30 20:19",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 24247,
+    "tag": "모집",
+    "viewers": 2037,
+    "peak": 2037,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/kto9472/post/216756011"
+   },
+   {
+    "id": "tft",
+    "nick": "TFT공식",
+    "title": "STS 프리즘 투어 예선 진행 안내",
+    "body": " ",
+    "date": "2026-12-30 13:40",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 548,
+    "tag": "대회",
+    "viewers": 0,
+    "peak": 1824,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/tft/post/216730143"
+   },
+   {
+    "id": "6650junghun",
+    "nick": "유봉훈",
+    "title": "동아리원 모집합니다 ^^",
+    "body": "🌹 [회원모집] 좋은 인연은... 좋은 사람으로부터 시작됩니다...^^ 🌹안녕하십니까~~!!좋목동 동아리장 유봉훈 인사 올립니다...(_ _)좋은 목적을 가진 동아리라서『 좋.목....",
+    "date": "2026-12-28 18:47",
+    "cat": "크루모집",
+    "deadline": "",
+    "reads": 8272,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 1785,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/6650junghun/post/216577981"
+   },
+   {
+    "id": "jangjh5409",
+    "nick": "진호.",
+    "title": "와우동 오늘 12시~1시 새벽 넘어가는 시간 2명 구합니다.",
+    "body": "안녕하세요와우동과 함께 심굴 갈 사람 구합니다.일시 : 12월 28일 후열 시간대 (12시~1시 이후 출발)모집인원 : 딜 2명 스트리머 우대 일반인 지원가능[신청조건]심굴 안...",
+    "date": "2026-12-28 21:38",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 1646,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 1733,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/jangjh5409/post/216593687"
+   },
+   {
+    "id": "beadyo97",
+    "nick": "구슬요",
+    "title": "스타크래프트 메운디 3:3 CK 하실 분들을 모집합니다 (2명)",
+    "body": "2027년 1월 7일 오후 8시![확정인원]구슬요 하나나 킹냥이 비몽[모집 멤버]2인-애청자 3000명-스타크래프트 메운디 처음 해봤어도 다 알려드립니당-구덜식-대결이 가능하신 분...",
+    "date": "2026-12-31 01:51",
+    "cat": "스타",
+    "deadline": "",
+    "reads": 918,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 1650,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/beadyo97/post/216790603"
+   },
+   {
+    "id": "jujuing",
+    "nick": "쥬쥬쥬세요",
+    "title": "👀 쥬이봤 컨텐츠 공지 + 시청자 경품 이벤트 🎁",
+    "body": "안녕하세요 쥬쥬입니당-!2026년을 마무리하며 **‘쥬쥬 / JUP / JSA / 숲 이슈’**를 함께 돌아보는 컨텐츠를 해보려고 합니다!!방송국에 만들어둔 [👀-쥬쥬 이거 봤어?...",
+    "date": "2026-12-31 00:32",
+    "cat": "기획",
+    "deadline": "",
+    "reads": 1220,
+    "tag": "공지",
+    "viewers": 0,
+    "peak": 1481,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/jujuing/post/216783095"
+   },
+   {
+    "id": "s970824",
+    "nick": "춘빵이",
+    "title": "11시에 서든 할 스머 구합니다",
+    "body": " 댓글 달아주세요!!!!말이 친구지????그냥 댓글로만 친구지??디코로만 친구지?????나 할거 없는데???너네 다 그냥 말만 친구인거지????????????????????????...",
+    "date": "2026-12-30 22:31",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 2033,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 1264,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/s970824/post/216770023"
+   },
+   {
+    "id": "dbstnqls812",
+    "nick": "귤송",
+    "title": "🍊 귤송 굿즈 로고 디자인 멸망전 🍊",
+    "body": "🍊 귤송 굿즈 로고 디자인 멸망전 🍊귤송의 후드집업 굿즈를 제작하기에 앞서 꾸벅단 분들과 함께 로고를 만들어보려고 합니다!혼자 고민하는 것보다 꾸벅단 분들의 다양한 아이디어를 모으...",
+    "date": "2026-12-31 02:28",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 671,
+    "tag": "대회",
+    "viewers": 0,
+    "peak": 1224,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/dbstnqls812/post/216793575"
+   },
+   {
+    "id": "secretto486",
+    "nick": "비밀소녀♥",
+    "title": "목요일밤 마다 시청자의 배꼽을 책임지는 프로그램의 고정 크루 모집합니다.",
+    "body": "목요일밤에 라이브 혹은 녹화를 짬뽕해서 좀 더 퀄리티 있는? 라이브 쇼를 매주 진행 해볼까 합니다.(근데 망하거나 재미없으면 빠그라질수도 있음) 약간 옛날 고놀 갬성 내면서 SNL...",
+    "date": "2026-12-29 17:30",
+    "cat": "크루모집",
+    "deadline": "",
+    "reads": 1619,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 1189,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/secretto486/post/216655953"
+   },
+   {
+    "id": "larothy",
+    "nick": "라로시_",
+    "title": "와우 포에버 지하심굴(10인) 고정 공대 구합니다",
+    "body": "다음주부터 와우 포에버 지하심굴 10인 고정 공대 구합니다!!!!!!!!!!!!!!!!시청자 가능!!!!!!!!!!!!!!매주 정해진 날짜나 시간이 있는건 아니고최대한 많은 분들이...",
+    "date": "2026-12-28 10:07",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 1386,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 1178,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/larothy/post/216555501"
+   },
+   {
+    "id": "5015zz",
+    "nick": "퍼터키컨충",
+    "title": "키보드대회 우승을위한 마지막퍼즐",
+    "body": "와 부캐 전재산 100억다털각오로 했는데20억만에 붙었습니다강화스포 목격했어요 왼쪽아래 금빛뜨는순간 얼었습니다비록 그땐 붙지못했지만계정주신 쎄하다님 감사드립니다킴네가준 케빈뮐러가 ...",
+    "date": "2026-12-29 12:15",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 991,
+    "tag": "대회",
+    "viewers": 225,
+    "peak": 1137,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/5015zz/post/216641221"
+   },
+   {
+    "id": "ayanesena",
+    "nick": "아야네_세나",
+    "title": "멸망전 경매",
+    "body": " 세나 밥 든든히 먹고 대기 중임니다배움이 많이 필요함니다ㅠㅠㅠㅠ응처 열심히 듣고 뜌ㅣ겠숨니다말씀 주시면 바로 뱅온하겠숨니다자아 빼고 맞겠슴디다디코 어디에 계시나요..?필요하시면 ...",
+    "date": "2026-12-28 20:53",
+    "cat": "대회",
+    "deadline": "",
+    "reads": 737,
+    "tag": "대회",
+    "viewers": 0,
+    "peak": 1096,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/ayanesena/post/216589223"
+   },
+   {
+    "id": "bboringirl",
+    "nick": "뽀린걸",
+    "title": "잔디동부터 배그멸망전 그리고 새해맞이까지",
+    "body": "2026년 마지막도 2026년의 시작도뽀글스와 함께하고 싶어딱2시에는 못올거같고2시30분 전후로 뱅온해서3시 잔디동5시 배그연습7시 배그멸망전...알찬스케쥴!곧 만나요~",
+    "date": "2026-12-31 13:54",
+    "cat": "배그",
+    "deadline": "",
+    "reads": 581,
+    "tag": "대회",
+    "viewers": 0,
+    "peak": 1089,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/bboringirl/post/216820663"
+   },
+   {
+    "id": "hobal115end",
+    "nick": "호발",
+    "title": "☀️2027년 다 같이 맞이 하실 분 (BIP 소속 대상)☀️",
+    "body": "기습이라서 아무도 안 오면 나랑 랑이들이랑 같이 카운트다운 ㄱㄱ시청자들은 참여 시 마이크 절대 키면 안댐.",
+    "date": "2026-12-31 22:35",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 285,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 793,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/hobal115end/post/216868633"
+   },
+   {
+    "id": "chunbongtv",
+    "nick": "춘봉_",
+    "title": "사자컴퍼니 새로운 멤버를 모집합니다.",
+    "body": "2027 사자컴퍼니 신규 멤버 모집합니다. 사자컴퍼니는 방송인 컨텐츠와 서버를 제작, 운영, 기획하는 팀입니다. 지난 한 해 식구들과 함께 그냥서버3까지 만들었고, SOOP 어워드...",
+    "date": "2026-12-30 15:10",
+    "cat": "마크",
+    "deadline": "",
+    "reads": 1612,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 785,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/chunbongtv/post/216734053"
+   },
+   {
+    "id": "chunbongtv",
+    "nick": "춘봉_",
+    "title": "공지 [모집] 그냥서버 : 빚의속도 입주 신청 공지",
+    "body": "신청하기 서버기간2027. 2. 5 ~ 2. 262부, 후열로 편하게 즐기실 수 있도록 기간을 3주로 정했습니다.개인 일정에 맞춰서 언제든지 들어오셔서 즐기시면 됩니다.서버컨셉숨만...",
+    "date": "2026-12-31 19:39",
+    "cat": "마크",
+    "deadline": "2027-02-26",
+    "reads": 1119,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 785,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/chunbongtv/post/216847655"
+   },
+   {
+    "id": "chunbongtv",
+    "nick": "춘봉_",
+    "title": "[모집] 2027 시청자 신년 타로 예약 받겠습니다 🦁",
+    "body": "안녕하세요, 춘봉입니다. 시청자분들의 신년 타로를 봐드리려고 합니다. 늘 방송을 찾아와 주셔서 고맙습니다. 새해에는 여러분의 이야기를 들려주세요. 타로가 처음이어도 괜찮아요.■ 타...",
+    "date": "2026-12-29 17:39",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 629,
+    "tag": "모집",
+    "viewers": 0,
+    "peak": 785,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/chunbongtv/post/216656503"
+   },
+   {
+    "id": "aangdoxx",
+    "nick": "앙또",
+    "title": "무소유 하실 분 모십니다",
+    "body": " 🪷 무소유 하실 분 모십니다 필수 조건 ⛏️마인크래프트 보유자📿스님 코스프레 가능한 자(버추얼은 머리 밀고 오셔야 함) ...",
+    "date": "2026-12-30 20:15",
+    "cat": "마크",
+    "deadline": "",
+    "reads": 1372,
+    "tag": "모집",
+    "viewers": 154,
+    "peak": 650,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/aangdoxx/post/216755505"
+   },
+   {
+    "id": "understay",
+    "nick": "HyuN.고석현",
+    "title": "합숙생 선발전",
+    "body": "이씀당 ^^6전에 올개얀 ",
+    "date": "2026-12-27 17:32",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 153,
+    "tag": "모집",
+    "viewers": 67,
+    "peak": 529,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/understay/post/216486935"
+   },
+   {
+    "id": "singu64",
+    "nick": "싱유",
+    "title": "[싱크빅 vs 조물조물] 대결이 도와주실 오빵이 구함",
+    "body": "안녕하세요. 싱유입니다.지금 싱크빅 vs 조물조물 종겜 대결이 시작되었습니다대결이 받고 있는데 조금씩이라도 부탁드립니다!3,000개 받아야 하는데여러분들의 도움이 필요해요!1,00...",
+    "date": "2026-12-29 18:49",
+    "cat": "기타",
+    "deadline": "",
+    "reads": 104,
+    "tag": "모집",
+    "viewers": 88,
+    "peak": 188,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/singu64/post/216661851"
+   },
+   {
+    "id": "natty09",
+    "nick": "냐쵸♥",
+    "title": "1/2 저녁 9시 탸코냥이 하이잘 20인 레이드 모집합니당~!",
+    "body": "이번주도오.. 하이잘 20인 레이드 인원 모집합니당!꼭 냥펠타운(냐쵸 와포길드)가 아니여도 괜찮습니다!그냥 냐쵸 방송 보시는 분들이면 다 가능하구요옹!이번주는 하이잘 1일컷으로 하...",
+    "date": "2026-12-31 00:57",
+    "cat": "크루모집",
+    "deadline": "",
+    "reads": 275,
+    "tag": "모집",
+    "viewers": 56,
+    "peak": 156,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/natty09/post/216785691"
+   },
+   {
+    "id": "910317",
+    "nick": "미쓰리",
+    "title": "내전하실분",
+    "body": "디코필수티어제한없음롤아이디 / 최고티어 / 주라인부라인 ",
+    "date": "2026-12-29 21:37",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 220,
+    "tag": "모집",
+    "viewers": 55,
+    "peak": 86,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/910317/post/216677315"
+   },
+   {
+    "id": "910317",
+    "nick": "미쓰리",
+    "title": "미락배 내전하실분",
+    "body": "디코필수티어제한없음롤아이디 / 최고티어 / 주라인부라인 ",
+    "date": "2026-12-31 23:15",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 196,
+    "tag": "모집",
+    "viewers": 55,
+    "peak": 86,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/910317/post/216873283"
+   },
+   {
+    "id": "910317",
+    "nick": "미쓰리",
+    "title": "여난배 내전하실분",
+    "body": "디코필수티어제한없음롤아이디 / 최고티어 / 주라인부라인 ",
+    "date": "2026-12-30 13:41",
+    "cat": "종합게임",
+    "deadline": "",
+    "reads": 150,
+    "tag": "모집",
+    "viewers": 55,
+    "peak": 86,
+    "watched": false,
+    "url": "https://www.sooplive.com/station/910317/post/216730157"
+   }
+  ],
+  "food": {
+   "franchise": [
+    {
+     "title": "빽다방, 스페셜티 원두 ‘시그니처 블렌드 캡슐커피’ 출시",
+     "url": "https://www.foodbank.co.kr/news/articleView.html?idxno=68983",
+     "source": "식품외식경제",
+     "kind": "franchise",
+     "brand": "빽다방",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "맥도날드, 행운과 나눔을 더한 한정 메뉴 ‘행운버거’ 출시",
+     "url": "https://www.foodbank.co.kr/news/articleView.html?idxno=68982",
+     "source": "식품외식경제",
+     "kind": "franchise",
+     "brand": "맥도날드",
+     "date": "2026-12-24"
+    }
+   ],
+   "cvs": []
+  }
+ }
+}

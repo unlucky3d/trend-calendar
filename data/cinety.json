@@ -113,6 +113,16 @@
    "live": true
   },
   {
+   "title": "사도",
+   "start": "2027-01-01",
+   "startTime": "저녁 6시",
+   "end": "",
+   "endTime": "",
+   "kind": "영화",
+   "url": "https://cinety.sooplive.com/board/notice/216957143",
+   "live": true
+  },
+  {
    "title": "소드 아트 온라인",
    "start": "",
    "startTime": "",
@@ -161,7 +171,7 @@
    "영화·드라마·애니메이션 전 회차 무료 시청!",
    "이런 콘텐츠는 어때요?"
   ],
-  "free": 14,
+  "free": 12,
   "schedule": [
    "[공지] 같이보기 콘텐츠 일정 정리 (11월)",
    "78631794472763322.png"
